@@ -1,0 +1,120 @@
+{
+  "standard_return_days": 30,
+  "late_return_days": 60,
+  "defect_days": 365,
+  "label_fee_usd": 8,
+  "incomplete_deduction_pct": 15,
+  "approval_limit_usd": 250,
+  "max_90d_returns_before_handoff": 3,
+  "late_credit_bonus_pct": 0,
+  "money_scale": 100,
+  "tool_props": {
+    "ask_person": [
+      "persona_id",
+      "question"
+    ],
+    "helpdesk_customer_returns": [
+      "customer",
+      "days"
+    ],
+    "helpdesk_get_ticket": [
+      "ticket_id"
+    ],
+    "helpdesk_note": [
+      "ticket_id",
+      "text",
+      "idempotency_key"
+    ],
+    "helpdesk_reply": [
+      "ticket_id",
+      "text",
+      "idempotency_key"
+    ],
+    "helpdesk_set_status": [
+      "ticket_id",
+      "status",
+      "idempotency_key"
+    ],
+    "mark_build_complete": [
+      "order_id",
+      "release"
+    ],
+    "payments_credit": [
+      "order_id",
+      "line_id",
+      "amount",
+      "customer",
+      "reason",
+      "idempotency_key"
+    ],
+    "payments_exchange": [
+      "order_id",
+      "line_id",
+      "sku",
+      "idempotency_key"
+    ],
+    "payments_find_orders": [
+      "query"
+    ],
+    "payments_get_order": [
+      "order_id"
+    ],
+    "payments_label": [
+      "order_id",
+      "line_id",
+      "free",
+      "idempotency_key"
+    ],
+    "payments_refund": [
+      "order_id",
+      "line_id",
+      "amount",
+      "reason",
+      "idempotency_key"
+    ],
+    "payments_replacement": [
+      "order_id",
+      "line_id",
+      "idempotency_key"
+    ],
+    "policy_list": [],
+    "policy_read": [
+      "page_id"
+    ],
+    "practice_reset": [
+      "instance"
+    ],
+    "report_change_live": [
+      "order_id",
+      "version",
+      "commit_sha",
+      "endpoints"
+    ],
+    "teamchat_get_approval": [
+      "approval_id"
+    ],
+    "teamchat_post": [
+      "channel",
+      "text",
+      "idempotency_key"
+    ],
+    "teamchat_request_approval": [
+      "channel",
+      "subject",
+      "amount",
+      "reason",
+      "idempotency_key"
+    ],
+    "view": []
+  },
+  "holiday_window": {
+    "enabled": false,
+    "start_month": 11,
+    "start_day": 15,
+    "end_month": 12,
+    "end_day": 31,
+    "window_days": 45
+  },
+  "signature": "Halden Trail Support",
+  "approval_channel": "refund-approvals"
+}
